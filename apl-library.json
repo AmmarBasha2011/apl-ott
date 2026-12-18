@@ -1,0 +1,20 @@
+{
+  "name": "ott",
+  "package": "ott-jax",
+  "version": "1.0.0",
+  "title": "مكتبة ott للغة APL",
+  "description": "مكتبة ott للغة APL. كلمات عربية للغة APL تلف حزمة ott.",
+  "entry": "ott_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ott-jax"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ott"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ott"
+}
