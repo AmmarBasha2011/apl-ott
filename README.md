@@ -1,3 +1,5 @@
+Last updated: 2026-12-18
+
 # مكتبة ott للغة APL
 
 مكتبة ott للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ott`.
